@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fwago - Landing Page Redesign</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #222;
+            line-height: 1.6;
+            scroll-behavior: smooth; /* enables smooth scrolling */
+        }
+        header {
+            position: relative;
+            background: url('https://framerusercontent.com/images/bcTndbaqtqqHKKP8bnEk26vwaA.png?scale-down-to=2048') center/cover no-repeat;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+        header h1, header p, header .btn-primary {
+            position: relative;
+            z-index: 2;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+        .btn-primary {
+            background-color: #FF7A00;
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        .section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+        }
+        .card img {
+            width: 60px;
+            margin-bottom: 15px;
+        }
+        .cta-section {
+            background-color: #FFFAF3;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .cta-section h2 {
+            margin-bottom: 20px;
+        }
+        .input-group {
+            display: flex;
+            justify-content: center;
+            max-width: 400px;
+            margin: 20px auto;
+        }
+        .input-group input {
+            padding: 12px;
+            border: 1px solid #ccc;
+            flex: 1;
+            border-radius: 8px 0 0 8px;
+            outline: none;
+        }
+        .input-group button {
+            background-color: #FF7A00;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 0 8px 8px 0;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Renting Made for Motion</h1>
+        <p>No scams. No ghost landlords. Just verified homes for students and young professionals in Nigeria. One simple plan for everything home.</p>
+        <a href="#signup-form" class="btn-primary">Get early Access</a>
+    </header>
+
+    <section class="section">
+        <h2>How Fwago Works</h2>
+        <div class="grid-3">
+            <div class="card">
+                <img src="https://img.icons8.com/ios-filled/50/FF7A00/edit-property.png" alt="Step 1">
+                <h3>Tell Us Your Needs</h3>
+                <p>Choose your city, home type, and move-in plan.</p>
+            </div>
+            <div class="card">
+                <img src="https://img.icons8.com/ios-filled/50/FF7A00/home.png" alt="Step 2">
+                <h3>Get Matched</h3>
+                <p>We connect you to verified homes and real people.</p>
+            </div>
+            <div class="card">
+                <img src="https://img.icons8.com/ios-filled/50/FF7A00/move-by-trolley.png" alt="Step 3">
+                <h3>Move in, Stress-Free</h3>
+                <p>Move in without hassle. Split rent with friends and colleagues. Get 24/7 support.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background:#F9F9F9;">
+        <h2>Why Choose Fwago?</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>Trust Ecosystem</h3>
+                <p>No scams. No ghost landlords. Every listing is verified. Every renter is vetted. Every payment is secure.</p>
+            </div>
+            <div class="card">
+                <h3>Complete Housing</h3>
+                <p>Enjoy digital concierge for your homes. <br>Cleaning, laundry, and room care services included.</p>
+            </div>
+            <div class="card">
+                <h3>Flexible Living</h3>
+                <p>Move homes easily and split rent monthly when available. Get access to more rental flow.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="signup-form">
+        <h2>Together we are building a safer, more credible rental ecosystem for Nigeria’s next generation</h2>
+        <p>Join the waitlist and be the first to move. Early Access available now.</p>
+
+        <!-- Mailchimp form -->
+        <form action="https://YOUR_DC.list-manage.com/subscribe/post?u=YOUR_U_VALUE&amp;id=YOUR_ID_VALUE" 
+              method="post" 
+              target="_blank" 
+              novalidate 
+              class="input-group">
+            <input type="email" name="EMAIL" placeholder="Enter your email" required>
+            <button type="submit">Get Early Access</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+</body>
+</html>
